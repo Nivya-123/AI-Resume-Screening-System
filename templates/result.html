@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+        }
+
+        .result-box {
+            background: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #11998e;
+            font-size: 28px;
+            line-height: 1.4;
+        }
+
+        .prediction {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .confidence {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        a {
+            text-decoration: none;
+            padding: 10px 25px;
+            background: #11998e;
+            color: white;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #0e7c72;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="result-box">
+        <h1>Prediction Result</h1>
+
+        <div class="prediction">
+            Job Category: {{ prediction }}
+        </div>
+
+        <div class="confidence">
+            Confidence: {{ confidence }}%
+        </div>
+
+        <a href="/">Upload Another Resume</a>
+    </div>
+
+</body>
+</html>
